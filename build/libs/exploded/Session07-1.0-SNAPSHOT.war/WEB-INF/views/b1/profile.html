@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form th:action="@{/merchant/update-profile}" th:object="${RestaurantName}" method="post">
+        <label>Tên hàng</label>
+        <input type="text" th:field="*{name}">
+        <label>Số điện thoại</label>
+        <input type="text" th:field="*{phone}">
+        <label>Đang mở</label>
+        <input type="checkbox" th:field="*{active}">
+        <button type="submit">Cập nhật</button>
+    </form>
+</body>
+</html>
